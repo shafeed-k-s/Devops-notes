@@ -38,5 +38,5 @@ This repository contains my notes and practical learning from my DevOps and Clou
 
 It will be updated regularly as I progress through the course.
 
-<img width="712" height="365" alt="Screenshot 2026-12-01 202359" src="https://github.com/user-attachments/assets/10f6cc24-43eb-4975-b2ea-eec0cfcb4a56" />
+
 
