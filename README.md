@@ -286,8 +286,7 @@ notes.txt now?
 
 <img width="866" height="300" alt="Screenshot 2026-12-03 231317" src="https://github.com/user-attachments/assets/63ca3805-d1dc-4aae-82e8-c0c4c70623cd" />
 
-The change to devops-notes.txt is now in your Working Directory only (unstaged), and has been cleared out of both your Local Repository (HEAD) and your Staging Area
-(Index). What git reset HEAD~1 (mixed reset) did in your terminalLocal Repository (HEAD): Rolled back one commit (6c13e47 -> d04adaf).Staging Area (Index): Rese the staging area to match the older commit, unstaging all changes (which is why Git output Unstaged changes after reset: M devops-notes.txt and git status shows modified: devops-notes.txt in red under Changes not staged for commit:).Working Directory: Kept all your actual file edits intact on disk ("The new line added to Devops file" and "The new line again added to Devops file" are both still in devops-notes.txt), ready for you to review or selectively git add again. Because --mixed is Git's default mode when you omit a flag (git reset HEAD~1 is identical to git reset --mixed HEAD~1), it undoes both the commit and git add, leaving your work safe as unstaged modifications in your working directory 44.Stage and commit it again
+ 44.Stage and commit it again
 
 <img width="806" height="396" alt="Screenshot 2026-12-03 231433" src="https://github.com/user-attachments/assets/c245e616-8177-4c3c-9ecc-9a1cf20dfb79" />
 
